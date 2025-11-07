@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Developer Path Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Discover Your Web Developer Path</h1>
+            <p class="subtitle">A personalized quiz to help you choose between Front-End, Back-End, or Full-Stack development</p>
+        </header>
+
+        <div id="welcomeScreen" class="screen active">
+            <div class="welcome-content">
+                <h2>Welcome!</h2>
+                <p>This comprehensive quiz will analyze your interests, preferences, and strengths across multiple dimensions:</p>
+                <ul class="features-list">
+                    <li>💻 Technical interests and problem-solving style</li>
+                    <li>🎨 Visual design vs. logical architecture preferences</li>
+                    <li>🛠️ Tool and technology affinity</li>
+                    <li>👥 Work style and collaboration preferences</li>
+                    <li>🎯 Career goals and learning preferences</li>
+                </ul>
+                <p><strong>Time to complete:</strong> 5-7 minutes<br>
+                <strong>Questions:</strong> 20 thoughtful questions</p>
+                <button id="startBtn" class="btn btn-primary">Start Quiz</button>
+            </div>
+        </div>
+
+        <div id="quizScreen" class="screen">
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <p class="progress-text">Question <span id="currentQuestion">1</span> of <span id="totalQuestions">20</span></p>
+            </div>
+
+            <div id="questionContainer" class="question-container">
+                <!-- Questions will be inserted here dynamically -->
+            </div>
+
+            <div class="navigation">
+                <button id="prevBtn" class="btn btn-secondary" disabled>Previous</button>
+                <button id="nextBtn" class="btn btn-primary" disabled>Next</button>
+            </div>
+        </div>
+
+        <div id="resultsScreen" class="screen">
+            <div class="results-content">
+                <h2>Your Results</h2>
+                <div id="resultsContainer">
+                    <!-- Results will be inserted here -->
+                </div>
+                <button id="retakeBtn" class="btn btn-secondary">Retake Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
